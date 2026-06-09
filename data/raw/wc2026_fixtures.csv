@@ -1,0 +1,73 @@
+date,home_team,away_team,home_score,away_score,group,matchday,played,stage,is_neutral
+,USA,Panama,,,A,1,False,Group Stage,1
+,Honduras,Bolivia,,,A,1,False,Group Stage,1
+,USA,Honduras,,,A,2,False,Group Stage,1
+,Panama,Bolivia,,,A,2,False,Group Stage,1
+,USA,Bolivia,,,A,3,False,Group Stage,1
+,Panama,Honduras,,,A,3,False,Group Stage,1
+,Canada,Morocco,,,B,1,False,Group Stage,1
+,Belgium,Croatia,,,B,1,False,Group Stage,1
+,Canada,Belgium,,,B,2,False,Group Stage,1
+,Morocco,Croatia,,,B,2,False,Group Stage,1
+,Canada,Croatia,,,B,3,False,Group Stage,1
+,Morocco,Belgium,,,B,3,False,Group Stage,1
+,Mexico,Ecuador,,,C,1,False,Group Stage,1
+,Switzerland,Cameroon,,,C,1,False,Group Stage,1
+,Mexico,Switzerland,,,C,2,False,Group Stage,1
+,Ecuador,Cameroon,,,C,2,False,Group Stage,1
+,Mexico,Cameroon,,,C,3,False,Group Stage,1
+,Ecuador,Switzerland,,,C,3,False,Group Stage,1
+,Argentina,Chile,,,D,1,False,Group Stage,1
+,Serbia,Ivory Coast,,,D,1,False,Group Stage,1
+,Argentina,Serbia,,,D,2,False,Group Stage,1
+,Chile,Ivory Coast,,,D,2,False,Group Stage,1
+,Argentina,Ivory Coast,,,D,3,False,Group Stage,1
+,Chile,Serbia,,,D,3,False,Group Stage,1
+,France,Japan,,,E,1,False,Group Stage,1
+,Albania,Nigeria,,,E,1,False,Group Stage,1
+,France,Albania,,,E,2,False,Group Stage,1
+,Japan,Nigeria,,,E,2,False,Group Stage,1
+,France,Nigeria,,,E,3,False,Group Stage,1
+,Japan,Albania,,,E,3,False,Group Stage,1
+,Brazil,Colombia,,,F,1,False,Group Stage,1
+,South Korea,Saudi Arabia,,,F,1,False,Group Stage,1
+,Brazil,South Korea,,,F,2,False,Group Stage,1
+,Colombia,Saudi Arabia,,,F,2,False,Group Stage,1
+,Brazil,Saudi Arabia,,,F,3,False,Group Stage,1
+,Colombia,South Korea,,,F,3,False,Group Stage,1
+,Spain,Turkey,,,G,1,False,Group Stage,1
+,South Africa,Iran,,,G,1,False,Group Stage,1
+,Spain,South Africa,,,G,2,False,Group Stage,1
+,Turkey,Iran,,,G,2,False,Group Stage,1
+,Spain,Iran,,,G,3,False,Group Stage,1
+,Turkey,South Africa,,,G,3,False,Group Stage,1
+,Portugal,Uruguay,,,H,1,False,Group Stage,1
+,Senegal,Scotland,,,H,1,False,Group Stage,1
+,Portugal,Senegal,,,H,2,False,Group Stage,1
+,Uruguay,Scotland,,,H,2,False,Group Stage,1
+,Portugal,Scotland,,,H,3,False,Group Stage,1
+,Uruguay,Senegal,,,H,3,False,Group Stage,1
+,England,Mali,,,I,1,False,Group Stage,1
+,Jordan,Venezuela,,,I,1,False,Group Stage,1
+,England,Jordan,,,I,2,False,Group Stage,1
+,Mali,Venezuela,,,I,2,False,Group Stage,1
+,England,Venezuela,,,I,3,False,Group Stage,1
+,Mali,Jordan,,,I,3,False,Group Stage,1
+,Netherlands,Egypt,,,J,1,False,Group Stage,1
+,Australia,New Zealand,,,J,1,False,Group Stage,1
+,Netherlands,Australia,,,J,2,False,Group Stage,1
+,Egypt,New Zealand,,,J,2,False,Group Stage,1
+,Netherlands,New Zealand,,,J,3,False,Group Stage,1
+,Egypt,Australia,,,J,3,False,Group Stage,1
+,Germany,DR Congo,,,K,1,False,Group Stage,1
+,Iraq,Denmark,,,K,1,False,Group Stage,1
+,Germany,Iraq,,,K,2,False,Group Stage,1
+,DR Congo,Denmark,,,K,2,False,Group Stage,1
+,Germany,Denmark,,,K,3,False,Group Stage,1
+,DR Congo,Iraq,,,K,3,False,Group Stage,1
+,Italy,Austria,,,L,1,False,Group Stage,1
+,Peru,Uzbekistan,,,L,1,False,Group Stage,1
+,Italy,Peru,,,L,2,False,Group Stage,1
+,Austria,Uzbekistan,,,L,2,False,Group Stage,1
+,Italy,Uzbekistan,,,L,3,False,Group Stage,1
+,Austria,Peru,,,L,3,False,Group Stage,1
