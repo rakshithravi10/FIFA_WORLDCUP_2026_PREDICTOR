@@ -22,8 +22,12 @@ FEATURES_CSV = DATA_PROCESSED / "features.csv"
 TEAM_STATS_CSV = DATA_PROCESSED / "team_stats.csv"
 
 # Model artefacts
-MODEL_PATH = MODELS_DIR / "xgb_model.pkl"
-ENCODER_PATH = MODELS_DIR / "label_encoder.pkl"
+# Legacy single-model path (kept for backward compat with `predict` command)
+MODEL_PATH          = MODELS_DIR / "xgb_model.pkl"
+# Stage-specific models (produced by `train` command)
+MODEL_BASELINE_PATH = MODELS_DIR / "xgb_model_baseline.pkl"  # no draw weighting  → knockout rounds
+MODEL_WEIGHTED_PATH = MODELS_DIR / "xgb_model_weighted.pkl"  # draw weight 2×      → group stage
+ENCODER_PATH        = MODELS_DIR / "label_encoder.pkl"
 
 # Ensure directories exist
 for _dir in (DATA_RAW, DATA_PROCESSED, MODELS_DIR):
@@ -49,12 +53,14 @@ POINTS_LOSS = 0
 # Tournament name weighting for training
 TOURNAMENT_WEIGHTS = {
     "FIFA World Cup": 2.0,
+    "FIFA World Cup qualification": 1.5,
+    "UEFA Euro qualification": 1.5,
     "Copa América": 1.6,
     "UEFA Euro": 1.6,
-    "Africa Cup of Nations": 1.4,
-    "AFC Asian Cup": 1.4,
-    "CONCACAF Gold Cup": 1.3,
-    "Confederations Cup": 1.3,
+    "Africa Cup of Nations": 1.5,
+    "AFC Asian Cup": 1.5,
+    "CONCACAF Gold Cup": 1.5,
+    "Confederations Cup": 1.5,
     "Friendly": 0.7,
 }
 
@@ -63,18 +69,40 @@ TOURNAMENT_WEIGHTS = {
 # ──────────────────────────────────────────────
 TARGET_CLASSES = {0: "Loss", 1: "Draw", 2: "Win"}  # From home team's perspective
 FEATURE_COLS = [
+    # ── Ranking ──
     "team_rank",
+    "team_rank_v2",
+    "team_rank_v3",
     "opp_rank",
-    "rank_diff",
+    "opp_rank_v2",
+    "opp_rank_v3",
+    "elo_diff",
+    "elo_diff_v2",
+    "elo_diff_v3",
+    "elo_diff_weighted",
+    "elo_diff_weighted_v2",
+    "elo_diff_weighted_v3",
+    # ── Rolling stats (last 5 matches) ──
     "team_avg_goals_scored_5",
     "team_avg_goals_conceded_5",
     "team_win_rate_5",
     "team_draw_rate_5",
+    "team_quality_of_opposition_rank_5",
     "opp_avg_goals_scored_5",
     "opp_avg_goals_conceded_5",
     "opp_win_rate_5",
+    "opp_quality_of_opposition_rank_5",
+    # ── Rolling stats (last 10 matches) — NEW ──
+    "team_goal_diff_avg_10",
+    "team_clean_sheet_rate_10",
+    "team_days_since_last_match",
+    "opp_goal_diff_avg_10",
+    "opp_clean_sheet_rate_10",
+    "opp_days_since_last_match",
+    # ── Head-to-head ──
     "h2h_win_rate",
     "h2h_goal_diff",
+    # ── Match context ──
     "is_neutral",
     "tournament_weight",
 ]
